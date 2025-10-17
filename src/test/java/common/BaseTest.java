@@ -68,7 +68,6 @@ public class BaseTest {
         // Reset behaviors
         options.setNoReset(true);
         options.setFullReset(false);
-
         return options;
     }
 
