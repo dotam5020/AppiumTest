@@ -1,0 +1,33 @@
+{
+  "devices": [
+    {
+      "deviceName": "Pixel_6_Pro",
+      "platformName": "Android",
+      "platformVersion": "14.0",
+      "udid": "emulator-5554",
+      "automationName": "UiAutomator2",
+      "package": "beta.ftel.cmr.enterprise",
+      "app": "/Users/pipi/Desktop/app-staging-release.apk"
+    },
+    {
+      "deviceName": "Pixel_8_Pro",
+      "platformName": "Android",
+      "platformVersion": "16.0",
+      "udid": "emulator-5554",
+      "automationName": "UiAutomator2",
+      "package": "beta.ftel.cmr.enterprise",
+      "app": "/Users/pipi/Desktop/app-staging-release.apk"
+    },
+    {
+      "deviceName": "device",
+      "platformName": "Android",
+      "platformVersion": "13",
+      "udid": "R58N94YZ0CD",
+      "automationName": "UiAutomator2",
+      "package": "beta.ftel.cmr.enterprise",
+      "app": "/Users/pipi/Desktop/app-staging-release.apk",
+      "noReset": true,
+      "autoGrantPermissions": true
+    }
+  ]
+}

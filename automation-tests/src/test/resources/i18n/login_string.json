@@ -1,0 +1,38 @@
+{
+  "getting_started_title": {
+    "en": "Getting started",
+    "vi": "Bắt đầu"
+  },
+  "enter_login_info_heading": {
+    "en": "Enter login information",
+    "vi": "Nhập thông tin đăng nhập"
+  },
+  "placeholder_account_login": {
+    "en": "Enter phone number or email",
+    "vi": "Nhập số điện thoại hoặc email"
+  },
+  "continue_btn": {
+    "en": "Continue",
+    "vi": "Tiếp tục"
+  },
+  "login": {
+    "en": "Login",
+    "vi": "Đăng nhập"
+  },
+  "login_with_sso_link" : {
+    "en": "or Login with SSO.",
+    "vi": "hoặc Đăng nhập với SSO."
+  },
+  "enter_your_login_credential" : {
+    "en": "Enter your login credential",
+    "vi": "Vui lòng nhập mật khẩu"
+  },
+  "enter_you_password" : {
+    "en": "Enter your password",
+    "vi": "Nhập mật khẩu của bạn"
+  },
+  "forgot_pass_word_and_reset" : {
+    "en": "Forgot your password? Reset here.",
+    "vi": "Quên mật khẩu? Khôi phục tại đây."
+  }
+}
