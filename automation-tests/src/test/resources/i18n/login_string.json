@@ -34,5 +34,37 @@
   "forgot_pass_word_and_reset" : {
     "en": "Forgot your password? Reset here.",
     "vi": "Quên mật khẩu? Khôi phục tại đây."
+  },
+  "home_title" : {
+    "en": "Home",
+    "vi": "Trang chủ"
+  },
+  "moments_title" : {
+    "en": "Moments",
+    "vi": "Khoảnh khắc"
+  },
+  "management_title" : {
+    "en": "Management",
+    "vi": "Quản lý"
+  },
+  "notifications_title" : {
+    "en": "Notifications",
+    "vi": "Thông báo"
+  },
+  "settings_title" : {
+    "en": "Settings",
+    "vi": "Cài đặt"
+  },
+  "nvr_chip" : {
+    "en": "NVR",
+    "vi": "NVR"
+  },
+  "camera_chip" : {
+    "en": "Camera",
+    "vi": "Camera"
+  },
+  "iot_chip" : {
+    "en": "IoT Devices",
+    "vi": "Thiết bị IoT"
   }
 }

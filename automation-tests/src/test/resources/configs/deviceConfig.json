@@ -1,13 +1,15 @@
 {
   "devices": [
     {
-      "deviceName": "Pixel_6_Pro",
+      "deviceName": "real_device",
       "platformName": "Android",
       "platformVersion": "14.0",
-      "udid": "emulator-5554",
+      "udid": "J7KNTGTC79HMEMI7",
       "automationName": "UiAutomator2",
-      "package": "beta.ftel.cmr.enterprise",
-      "app": "/Users/pipi/Desktop/app-staging-release.apk"
+      "package": "ftel.cmr.enterprise",
+      "activity": "*",
+      "noReset": true,
+      "ignoreHiddenApiPolicyError": true
     },
     {
       "deviceName": "Pixel_8_Pro",

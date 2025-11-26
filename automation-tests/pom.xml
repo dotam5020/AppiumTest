@@ -43,7 +43,7 @@
 
         <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
-            <artifactId>selenium-remote-infrastructure.driver</artifactId>
+            <artifactId>selenium-remote-driver</artifactId>
         </dependency>
 
         <dependency>
